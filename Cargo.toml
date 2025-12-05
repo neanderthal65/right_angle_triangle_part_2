@@ -1,0 +1,6 @@
+[package]
+name = "right_angle_triangle"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
